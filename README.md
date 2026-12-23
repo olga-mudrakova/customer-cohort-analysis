@@ -76,6 +76,13 @@
 
 ## 📊 Переглянути результати
 
-[Відкрити HTML-звіт Customer Cohort Analysis](https://olga-mudrakova.github.io/customer-cohort-analysis/cohort_report.html)
 
-[Переглянути Python Notebook](Retention_Cohort_HTML_Dashboard.ipynb)
+<p align="center">
+  <a href="https://olga-mudrakova.github.io/customer-cohort-analysis/cohort_report.html">
+    <img src="https://img.shields.io/badge/Переглянути-аналітичний_звіт-blue?style=for-the-badge" alt="Переглянути аналітичний звіт">
+  </a>
+  &nbsp;
+  <a href="https://github.com/olga-mudrakova/customer-cohort-analysis/blob/main/Retention_Cohort_HTML_Dashboard.ipynb">
+    <img src="https://img.shields.io/badge/Переглянути-Python_Notebook-orange?style=for-the-badge" alt="Переглянути Python Notebook">
+  </a>
+</p>
