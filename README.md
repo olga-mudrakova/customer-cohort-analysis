@@ -76,6 +76,6 @@
 
 ## 📊 Переглянути результати
 
-[Відкрити HTML-звіт Customer Cohort Analysis](cohort_report.html)
+[Відкрити HTML-звіт Customer Cohort Analysis](https://olga-mudrakova.github.io/customer-cohort-analysis/cohort_report.html)
 
 [Переглянути Python Notebook](Retention_Cohort_HTML_Dashboard.ipynb)
